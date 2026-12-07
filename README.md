@@ -47,8 +47,14 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="857" height="547" alt="WhatsApp Image 2026-12-07 at 8 48 15 PM" src="https://github.com/user-attachments/assets/40e972b7-a2bf-49cc-b07c-fb5e1d73e3b4" />
+
+<img width="853" height="553" alt="WhatsApp Image 2026-12-07 at 8 46 57 PM" src="https://github.com/user-attachments/assets/ca237737-ae86-4645-9cb6-361ac07199f1" />
+
+<img width="847" height="546" alt="WhatsApp Image 2026-12-07 at 8 46 57 PM (1)" src="https://github.com/user-attachments/assets/386f5d4a-6249-470c-9a52-97bb903d42ac" />
+
+### Name: Kamalikaa C
+### Register Number: 26015065
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
